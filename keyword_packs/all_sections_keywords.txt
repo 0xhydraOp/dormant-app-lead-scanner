@@ -1,0 +1,195 @@
+# Broad long-tail keyword campaign across major Google Play sections.
+# Blank lines and # comments are ignored.
+
+# Tools / utilities
+calculator
+scientific calculator
+unit converter
+currency converter
+file manager
+zip extractor
+qr scanner
+barcode scanner
+compass
+flashlight
+level tool
+ruler app
+speedometer
+altimeter
+sound meter
+metal detector
+wifi analyzer
+network scanner
+ip tools
+dns changer
+clipboard manager
+password generator
+screen dimmer
+blue light filter
+volume booster
+equalizer
+
+# Productivity / business
+notes
+sticky notes
+to do list
+shopping list
+grocery list
+calendar widget
+reminder
+invoice maker
+receipt maker
+quotation maker
+inventory manager
+stock manager
+attendance register
+expense tracker
+budget planner
+money tracker
+emi calculator
+loan calculator
+gst calculator
+tax calculator
+interest calculator
+profit calculator
+
+# Personalization
+icon pack
+theme pack
+launcher theme
+keyboard theme
+font changer
+lock screen
+screen locker
+caller screen
+edge lighting
+notification light
+live wallpaper
+ringtone
+name ringtone
+wallpaper
+
+# Photo / video
+photo editor
+photo frame
+photo collage
+photo blender
+name art
+quote maker
+text art
+ascii art
+video editor
+video player
+status saver
+story saver
+video status
+dp maker
+sticker maker
+
+# Audio / music
+music player
+mp3 cutter
+audio recorder
+voice recorder
+voice changer
+metronome
+guitar tuner
+piano keyboard
+drum pad
+soundboard
+prank sound
+air horn
+animal sounds
+dog whistle
+
+# Education / reference
+dictionary
+translator
+hindi dictionary
+tamil dictionary
+telugu dictionary
+english hindi dictionary
+typing tutor
+learn english
+kids learning
+alphabet tracing
+multiplication table
+periodic table
+chemistry formula
+physics formula
+math formula
+engineering calculator
+electrical calculator
+electronics calculator
+civil engineering
+mechanical engineering
+flashcards maker
+study planner
+exam reminder
+
+# Health / lifestyle
+bmi calculator
+calorie calculator
+pedometer
+step counter
+sleep tracker
+water reminder
+medicine reminder
+period tracker
+pregnancy calculator
+workout timer
+interval timer
+tabata timer
+habit tracker
+pomodoro timer
+focus timer
+
+# Regional / India
+hindi keyboard
+tamil keyboard
+telugu keyboard
+kannada keyboard
+marathi keyboard
+malayalam keyboard
+bengali keyboard
+gujarati keyboard
+punjabi keyboard
+urdu keyboard
+hindi calendar
+tamil calendar
+marathi calendar
+panchang
+rashifal
+kundli
+hanuman chalisa
+gita
+namaz time
+qibla compass
+shayari
+hindi status
+good morning images
+
+# Communication / legacy
+sms scheduler
+sms backup
+call blocker
+call recorder
+auto call recorder
+missed call reminder
+flash alert
+flash notification
+phone finder
+clap finder
+fake call
+fake sms
+
+# Games / entertainment simple niches
+dice roller
+coin flip
+random number
+random picker
+love calculator
+friendship calculator
+lie detector
+mosquito repellent
+hair clipper

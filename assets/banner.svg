@@ -1,0 +1,17 @@
+<svg width="1280" height="420" viewBox="0 0 1280 420" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1280" height="420" fill="#0B1220"/>
+  <path d="M0 310C170 240 280 355 430 278C610 186 710 72 895 124C1035 163 1120 250 1280 192V420H0V310Z" fill="#16A34A" opacity="0.20"/>
+  <path d="M0 340C155 280 292 380 470 312C650 244 725 160 880 184C1030 207 1128 300 1280 248V420H0V340Z" fill="#38BDF8" opacity="0.22"/>
+  <rect x="80" y="76" width="360" height="256" rx="18" fill="#111827" stroke="#334155" stroke-width="2"/>
+  <rect x="110" y="112" width="300" height="34" rx="8" fill="#1F2937"/>
+  <rect x="110" y="168" width="240" height="18" rx="9" fill="#22C55E"/>
+  <rect x="110" y="208" width="280" height="18" rx="9" fill="#38BDF8"/>
+  <rect x="110" y="248" width="190" height="18" rx="9" fill="#F59E0B"/>
+  <circle cx="372" cy="126" r="12" fill="#22C55E"/>
+  <path d="M505 124H575L625 210L575 296H505L555 210L505 124Z" fill="#22C55E"/>
+  <path d="M615 124H685L735 210L685 296H615L665 210L615 124Z" fill="#38BDF8"/>
+  <text x="790" y="156" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="700">Dormant App Lead Scanner</text>
+  <text x="790" y="220" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="26">Research public Google Play metadata, score dormant apps,</text>
+  <text x="790" y="258" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="26">and export leads for manual acquisition workflows.</text>
+  <text x="790" y="318" fill="#86EFAC" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="600">Python CLI • CSV + SQLite • Ethical app transfer research</text>
+</svg>

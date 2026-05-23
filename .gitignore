@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Runtime output and collected datasets
+data/
+output/
+logs/
+cache/
+*.csv
+*.xlsx
+*.xls
+*.db
+*.sqlite
+*.sqlite3
+
+# Node/build artifacts used by optional report helpers
+node_modules/
+npm-debug.log*
+
+# Local/internal planning notes
+Projector_spec.md
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
